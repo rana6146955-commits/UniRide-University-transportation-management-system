@@ -30,58 +30,58 @@ The project brings together Software Engineering, UI/UX Design, Relational Data 
 
 ## Application Preview
 
-![UniRide Landing Page](screenshots/Landing_Page.png)
+![UniRide Landing Page](UniRide_Selected_Screenshots/Landing_Page.png)
 
 ### Role-Based Dashboards
 
 | Student Dashboard | Driver Dashboard |
 |---|---|
-| ![Student Dashboard](screenshots/Student_Dashboard.png) | ![Driver Dashboard](screenshots/Driver_Dashboard.png) |
+| ![Student Dashboard](UniRide_Selected_Screenshots/Student_Dashboard.png) | ![Driver Dashboard](screenshots/Driver_Dashboard.png) |
 
 | Transportation Staff | System Administrator |
 |---|---|
-| ![Staff Dashboard](screenshots/Staff_Dashboard.png) | ![Admin Dashboard](screenshots/Admin_Dashboard.png) |
+| ![Staff Dashboard](UniRide_Selected_Screenshots/Staff_Dashboard.png) | ![Admin Dashboard](screenshots/Admin_Dashboard.png) |
 
 ### Seat Reservation & Additional-Bus Management
 
 | Student Reservations | Additional-Bus Management |
 |---|---|
-| ![Seat Reservation](screenshots/Seat_Reservation.png) | ![Additional Bus Management](screenshots/Additional_Bus_Management.png) |
+| ![Seat Reservation](UniRide_Selected_Screenshots/Seat_Reservation.png) | ![Additional Bus Management](screenshots/Additional_Bus_Management.png) |
 
 <details>
 <summary><b>Explore more application screens</b></summary>
 
 ### Login Page
 
-![Login Page](screenshots/Login_Page.png)
+![Login Page](UniRide_Selected_Screenshots/Login_Page.png)
 
 ### Route Exploration
 
-![Explore Routes](screenshots/Explore_Routes.png)
+![Explore Routes](UniRide_Selected_Screenshots/Explore_Routes.png)
 
 ### Route Map & Stops
 
-![Route Map](screenshots/Route_Map.png)
+![Route Map](UniRide_Selected_Screenshots/Route_Map.png)
 
 ### Reservation Management
 
-![Reservation Confirmed](screenshots/Reservation_Confirmed.png)
+![Reservation Confirmed](UniRide_Selected_Screenshots/Reservation_Confirmed.png)
 
 ### Incident Reporting
 
-![Report Incident](screenshots/Report_Incident.png)
+![Report Incident](UniRide_Selected_Screenshots/Report_Incident.png)
 
 ### Transportation Reports
 
-![Transportation Reports](screenshots/Transportation_Reports.png)
+![Transportation Reports](UniRide_Selected_Screenshots/Transportation_Reports.png)
 
 ### Roles & Permissions
 
-![Roles and Permissions](screenshots/Roles_and_Permissions.png)
+![Roles and Permissions](UniRide_Selected_Screenshots/Roles_and_Permissions.png)
 
 ### Arabic Interface
 
-![Arabic Dashboard](screenshots/Arabic_Dashboard.png)
+![Arabic Dashboard](UniRide_Selected_Screenshots/Arabic_Dashboard.png)
 
 </details>
 
