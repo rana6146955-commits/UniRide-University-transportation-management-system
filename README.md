@@ -1,7 +1,5 @@
 # UniRide-University-transportation-management-system
 
-# UniRide | University Transportation Management System
-
 **Software Engineering Team Project — Damietta University**
 
 UniRide is a role-based university transportation management system designed to simplify campus transportation, improve communication, reduce overcrowding, and help transportation staff manage resources based on student demand.
