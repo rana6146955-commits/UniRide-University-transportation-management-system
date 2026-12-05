@@ -782,22 +782,22 @@ The following figures show the final model evaluations and allocation experiment
 
 #### Random Forest — Demand Forecasting
 
-![Held-out demand model comparison](ml-graphs/01_demand/heldout_mae_comparison.png)
+![Held-out demand model comparison](UniRide_ML_Portfolio/graphs/01_demand/heldout_mae_comparison.png)
 
 *Held-out demand model comparison.*
 
 <details>
 <summary><b>View additional evaluation graphs</b></summary>
 
-![Actual versus predicted passenger demand](ml-graphs/01_demand/actual_vs_predicted.png)
+![Actual versus predicted passenger demand](UniRide_ML_Portfolio/graphs/01_demand/actual_vs_predicted.png)
 
 *Actual versus predicted passenger demand.*
 
-![Demand prediction error distribution](ml-graphs/01_demand/error_distribution.png)
+![Demand prediction error distribution](UniRide_ML_Portfolio/graphs/01_demand/error_distribution.png)
 
 *Demand prediction error distribution.*
 
-![Demand prediction intervals](ml-graphs/01_demand/prediction_intervals.png)
+![Demand prediction intervals](UniRide_ML_Portfolio/graphs/01_demand/prediction_intervals.png)
 
 *Demand prediction intervals.*
 
@@ -805,18 +805,18 @@ The following figures show the final model evaluations and allocation experiment
 
 #### CatBoost — Delay Prediction
 
-![Held-out delay model comparison](ml-graphs/02_delay/heldout_mae_comparison.png)
+![Held-out delay model comparison](UniRide_ML_Portfolio/graphs/02_delay/heldout_mae_comparison.png)
 
 *Held-out delay model comparison.*
 
 <details>
 <summary><b>View additional evaluation graphs</b></summary>
 
-![CatBoost learning curves from recorded training checkpoints](ml-graphs/02_delay/training_learning_curves.png)
+![CatBoost learning curves from recorded training checkpoints](UniRide_ML_Portfolio/graphs/02_delay/training_learning_curves.png)
 
 *CatBoost learning curves from recorded training checkpoints.*
 
-![Final CatBoost feature importance](ml-graphs/02_delay/final_feature_importance.png)
+![Final CatBoost feature importance](UniRide_ML_Portfolio/graphs/02_delay/final_feature_importance.png)
 
 *Final CatBoost feature importance.*
 
@@ -824,18 +824,18 @@ The following figures show the final model evaluations and allocation experiment
 
 #### Bus Allocation Optimization
 
-![Validation trade-off between service and resources](ml-graphs/03_allocation/validation_service_vs_resources.png)
+![Validation trade-off between service and resources](UniRide_ML_Portfolio/graphs/03_allocation/validation_service_vs_resources.png)
 
 *Validation trade-off between service and resources.*
 
 <details>
 <summary><b>View additional evaluation graphs</b></summary>
 
-![Simulated unmet demand reduction](ml-graphs/03_allocation/final_demand_reduction.png)
+![Simulated unmet demand reduction](UniRide_ML_Portfolio/graphs/03_allocation/final_demand_reduction.png)
 
 *Simulated unmet demand reduction.*
 
-![Simulated seat utilization comparison](ml-graphs/03_allocation/final_seat_utilization.png)
+![Simulated seat utilization comparison](UniRide_ML_Portfolio/graphs/03_allocation/final_seat_utilization.png)
 
 *Simulated seat utilization comparison.*
 
@@ -988,10 +988,17 @@ UniRide/
 ├── Dashboard3.jpeg
 ├── Dashboard4.jpeg
 ├── Dashboard5.jpeg
-├── ml-graphs/
-│   ├── 01_demand/
-│   ├── 02_delay/
-│   └── 03_allocation/
+├── UniRide_ML_Portfolio/
+│   ├── graphs/
+│   │   ├── 01_demand/
+│   │   ├── 02_delay/
+│   │   ├── 03_allocation/
+│   │   └── 04_earlier_experiments/
+│   ├── metrics/
+│   ├── UniRide_Training_Public.ipynb
+│   ├── requirements.txt
+│   ├── GRAPH_INDEX.md
+│   └── README.md
 ├── diagrams/
 └── screenshots/
 ```
