@@ -776,6 +776,71 @@ flowchart LR
 
 The connected application uses JavaScript-compatible representations of the trained models for client-side inference. The Python models are trained beforehand; opening the website does not retrain them or require a running Python server. Database operations and operational allocation remain in the backend.
 
+### Selected Model & Optimization Results
+
+The following figures show the final model evaluations and allocation experiments. Additional plots are available in the full ML portfolio archive.
+
+#### Random Forest — Demand Forecasting
+
+![Held-out demand model comparison](ml-graphs/01_demand/heldout_mae_comparison.png)
+
+*Held-out demand model comparison.*
+
+<details>
+<summary><b>View additional evaluation graphs</b></summary>
+
+![Actual versus predicted passenger demand](ml-graphs/01_demand/actual_vs_predicted.png)
+
+*Actual versus predicted passenger demand.*
+
+![Demand prediction error distribution](ml-graphs/01_demand/error_distribution.png)
+
+*Demand prediction error distribution.*
+
+![Demand prediction intervals](ml-graphs/01_demand/prediction_intervals.png)
+
+*Demand prediction intervals.*
+
+</details>
+
+#### CatBoost — Delay Prediction
+
+![Held-out delay model comparison](ml-graphs/02_delay/heldout_mae_comparison.png)
+
+*Held-out delay model comparison.*
+
+<details>
+<summary><b>View additional evaluation graphs</b></summary>
+
+![CatBoost learning curves from recorded training checkpoints](ml-graphs/02_delay/training_learning_curves.png)
+
+*CatBoost learning curves from recorded training checkpoints.*
+
+![Final CatBoost feature importance](ml-graphs/02_delay/final_feature_importance.png)
+
+*Final CatBoost feature importance.*
+
+</details>
+
+#### Bus Allocation Optimization
+
+![Validation trade-off between service and resources](ml-graphs/03_allocation/validation_service_vs_resources.png)
+
+*Validation trade-off between service and resources.*
+
+<details>
+<summary><b>View additional evaluation graphs</b></summary>
+
+![Simulated unmet demand reduction](ml-graphs/03_allocation/final_demand_reduction.png)
+
+*Simulated unmet demand reduction.*
+
+![Simulated seat utilization comparison](ml-graphs/03_allocation/final_seat_utilization.png)
+
+*Simulated seat utilization comparison.*
+
+</details>
+
 ### Training Notebook & Evaluation Graphs
 
 | Resource | Content |
@@ -923,6 +988,10 @@ UniRide/
 ├── Dashboard3.jpeg
 ├── Dashboard4.jpeg
 ├── Dashboard5.jpeg
+├── ml-graphs/
+│   ├── 01_demand/
+│   ├── 02_delay/
+│   └── 03_allocation/
 ├── diagrams/
 └── screenshots/
 ```
