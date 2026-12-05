@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+catboost
+joblib
+openpyxl
+requests
+tqdm
+pyarrow
