@@ -968,22 +968,6 @@ The public GitHub Pages preview is not the live Supabase application. The projec
 
 ---
 
-## My Contribution
-
-My contribution focused on requirements engineering, project documentation, and transportation workflow specification. My portfolio also documents the extended database, machine learning and analytics work presented in this repository.
-
-- Defined the project problem, scope, and objectives.
-- Contributed to the project abstract and introduction.
-- Developed and organized functional requirements by user role.
-- Specified non-functional and user interface requirements.
-- Expanded seat reservation and bus capacity management requirements.
-- Defined additional-bus request, approval, assignment, and dispatch workflows.
-- Contributed to requirements consistency and system analysis.
-- Contributed to software engineering documentation.
-- Integrated and formatted the final project report.
-- Contributed to the final project presentation.
-- Organized the GitHub repository and project portfolio documentation.
-
 ## Project Information
 
 | | |
