@@ -1,13 +1,15 @@
-
 # UniRide — University Transportation Management System
 
 > Know your route. Reserve your seat. Get there on time.
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_UniRide-16877B?style=for-the-badge)](https://rana6146955-commits.github.io/UniRide-University-transportation-management-system/UniRide.html)
+[![Interactive Preview](https://img.shields.io/badge/Interactive_Preview-Launch_UniRide-16877B?style=for-the-badge)](https://rana6146955-commits.github.io/UniRide-University-transportation-management-system/UniRide.html)
 [![Figma](https://img.shields.io/badge/Figma-Explore_Prototype-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com/design/WbcLfucE5s3bcnSBaRmDOa/UniRide-%E2%80%94-Complete-Linked-Prototype?node-id=0-1&t=WQWAVZb92vV5HH2u-1)
 [![SDLC](https://img.shields.io/badge/SDLC-Development_Plan-173447?style=for-the-badge)](SDLC_Plan.md)
 [![Presentation](https://img.shields.io/badge/Presentation-PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)](UniRide%20%E2%80%94%20Software%20Engineering%20Project.pptx)
 [![Documentation](https://img.shields.io/badge/Documentation-Full_Report-173447?style=for-the-badge)](UniRide_Documentation.pdf)
+
+[![ML Notebook](https://img.shields.io/badge/ML-Training_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](UniRide_Training_Public.ipynb)
+[![ML Results](https://img.shields.io/badge/ML-Evaluation_Results-16877B?style=for-the-badge)](UniRide_ML_Portfolio.zip)
 
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -18,6 +20,15 @@
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 ![Agile](https://img.shields.io/badge/Methodology-Agile%20%2F%20Incremental-16877B?style=flat-square)
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+
 ## Overview
 
 UniRide is a bilingual, role-based university transportation management system developed as a **Software Engineering team project at Damietta University**.
@@ -26,24 +37,29 @@ The project addresses common university transportation challenges, including ove
 
 UniRide combines route browsing, seat reservations, capacity management, additional-bus requests, trip monitoring, and transportation operations in one centralized platform.
 
-The project brings together Software Engineering, UI/UX Design, Relational Data Modeling, Data Analytics, and Business Intelligence.
+The project brings together software engineering, UI/UX design, full-stack development, relational database engineering, machine learning, mathematical optimization, data analytics, and business intelligence.
+
+UniRide evolved from a standalone interactive prototype into a connected academic implementation using Supabase and PostgreSQL. The extended application integrates trained Random Forest and CatBoost regression models with browser-side inference, alongside backend resource-allocation logic. The public website linked here is the standalone preview; connected deployment files and live operational configuration are maintained separately.
 
 ## Project Resources
 
 | Resource | Link |
 |---|---|
-| Live Website | [Launch UniRide](https://rana6146955-commits.github.io/UniRide-University-transportation-management-system/UniRide.html) |
+| Interactive Website Preview | [Launch UniRide](https://rana6146955-commits.github.io/UniRide-University-transportation-management-system/UniRide.html) |
 | Project Documentation | [View Full Software Engineering Report](UniRide_Documentation.pdf) |
-| Website Source Code | [View HTML](UniRide.html) |
+| Standalone Interface | [View HTML](UniRide.html) |
 | UI/UX Design | [Explore Figma Prototype](https://www.figma.com/design/WbcLfucE5s3bcnSBaRmDOa/UniRide-%E2%80%94-Complete-Linked-Prototype?node-id=0-1&t=WQWAVZb92vV5HH2u-1) |
 | Application Screenshots | [View Screenshots](screenshots/) |
 | SDLC Plan | [View Development Plan](SDLC_Plan.md) |
 | Final Presentation | [Download PowerPoint](UniRide%20%E2%80%94%20Software%20Engineering%20Project.pptx) |
 | System Diagrams | [Browse All Diagrams](diagrams/) |
-| Diagrams Archive | [Download ZIP](UniRide_Diagrams.zip) |
 | Database Design | [View ERD](UniRide_ERD.svg) |
 | Evaluation Dataset | [Download Excel Dataset](UniRide_Scheduled_Bus_Evaluation_Enhanced.xlsx) |
 | Power BI Dashboards | [View Dashboards](#power-bi-dashboards) |
+| ML Training Notebook | [View Jupyter Notebook](UniRide_Training_Public.ipynb) |
+| ML Evaluation Portfolio | [Download Graphs & Metrics](UniRide_ML_Portfolio.zip) |
+| PostgreSQL Implementation | [Download Database Package](UniRide_PostgreSQL.zip) |
+| Microsoft SQL Server Implementation | [Download Database Package](UniRide_SQL_Server-2.zip) |
 
 ## Project at a Glance
 
@@ -192,7 +208,7 @@ UniRide was designed to address these challenges through a unified platform that
 - Manage access policies.
 - Manage backup and recovery procedures.
 
-> These features describe the overall system specification. The current prototype demonstrates selected workflows, while production-level functionality remains part of future development.
+> These features describe the overall system specification. The public preview demonstrates selected workflows. The separate connected implementation adds centralized persistence, API operations and machine learning; not every specified feature has been verified end-to-end or deployed in production.
 
 ---
 
@@ -261,9 +277,9 @@ flowchart LR
 | Requirements Analysis | Functional and non-functional requirements, actors, and use cases |
 | System Analysis | Actor-goal analysis, system boundaries, and data flows |
 | System Design | UML diagrams, ERD, architecture, and UI/UX design |
-| Development | Incremental development of the interactive prototype |
-| Testing & Evaluation | Planned workflow validation, defect identification, and simulated evaluation |
-| Deployment | Prototype hosting and project delivery |
+| Development | Incremental development of the prototype and connected application |
+| Testing & Evaluation | Database workflow checks, model evaluation, allocation tests, build validation, and simulated evaluation |
+| Deployment | Public prototype hosting and preparation of the connected application for deployment |
 | Maintenance | Bug fixes, improvements, and future system integration |
 
 The SDLC plan also includes proposed sprint schedules, risk management, requirement change management, and project deliverables.
@@ -311,7 +327,7 @@ The project includes software engineering models describing the system's structu
 | User Flow Diagram | Represents navigation and user journeys |
 | UI Wireframes | Describes interface structure and layout |
 
-[Browse All System Diagrams](diagrams/) · [Download All Diagrams as ZIP](UniRide_Diagrams.zip)
+[Browse All System Diagrams](diagrams/)
 
 ### Use Case Diagram
 
@@ -331,9 +347,27 @@ The proposed system follows a layered client-server architecture that separates 
 
 ![UniRide System Architecture](diagrams/System_Architecture.png)
 
-The architecture is designed to support future backend integration, relational database management, GPS tracking, and notification services.
+The diagram above documents the original system design. The extended implementation introduces a centralized relational database and API services; live GPS integration remains future work.
 
-The current HTML prototype demonstrates selected system workflows using browser-local data rather than a deployed backend database.
+### Connected Implementation Architecture
+
+```mermaid
+flowchart TD
+    U[Student / Driver / Staff / Admin] --> F[Web frontend]
+    F --> M[Client-side ML inference]
+    M --> R[Random Forest demand forecast]
+    M --> C[CatBoost delay scenario]
+    F <--> A[Supabase Edge Functions]
+    A <--> P[(PostgreSQL)]
+    A --> O[Constrained bus allocation]
+    O --> S[Staff approval]
+    S --> A
+    Q[SQL Server alternative] --- D[Relational database design]
+    P --- D
+    E[Evaluation workbook] --> B[Power BI dashboards]
+```
+
+The connected frontend is built with Vite for static hosting on Cloudflare Pages. The trained models execute in JavaScript, while Supabase handles authentication, database operations and allocation decisions. The SQL Server implementation is separate and is not the connected application's database. The public HTML preview continues to use local browser data.
 
 ### Additional System Models
 
@@ -505,12 +539,13 @@ The Figma prototype demonstrates interactions across student, driver, transporta
 
 ## Datasets
 
-UniRide uses two separate structured Excel datasets for application prototyping and simulated system evaluation.
+UniRide uses two structured Excel datasets for application prototyping and simulated system evaluation, alongside historical MBTA transportation data for delay-model training.
 
 | Dataset | Purpose | Availability |
 |---|---|---|
 | University Transportation Dataset | Application data and transportation operations | Not included due to file size |
-| Scheduled Bus Evaluation Dataset | Before-and-after simulation and Power BI analysis | [Download XLSX](UniRide_Scheduled_Bus_Evaluation_Enhanced.xlsx) |
+| Scheduled Bus Evaluation Dataset | Before-and-after simulation, demand modeling and Power BI analysis | [Download XLSX](UniRide_Scheduled_Bus_Evaluation_Enhanced.xlsx) |
+| Historical MBTA transportation data (2022) | Delay prediction research | Acquisition steps in the [training notebook](UniRide_Training_Public.ipynb) |
 
 ### 1. University Transportation Dataset
 
@@ -673,12 +708,122 @@ The following dashboards present the results of the simulated system evaluation.
 
 ---
 
+## Artificial Intelligence & Machine Learning
+
+UniRide incorporates predictive analytics and mathematical optimization to support transportation planning. The two trained regression models address different prediction tasks, while the allocation algorithm translates recorded demand and available resources into actionable recommendations.
+
+| Component | Algorithm | Purpose |
+|---|---|---|
+| Demand forecasting | Random Forest Regression | Estimate passenger demand before scheduled departures |
+| Delay prediction | CatBoost Regression | Estimate delay at an upcoming stop during a journey |
+| Additional-bus allocation | Constrained integer optimization | Select feasible combinations of available buses and drivers |
+
+### Random Forest — Demand Forecasting
+
+Random Forest combines 150 independently trained decision trees using bootstrap aggregation. Its regression output is the average of the tree predictions. The model uses route identifiers, distance, planned journey duration, departure hour, weekday, month and planned capacity. It was selected through comparison with simpler demand baselines.
+
+| Held-out approach | MAE (passengers) |
+|---|---:|
+| Random Forest | 3.4214 |
+| Capacity baseline | 3.4512 |
+| Random Forest without capacity | 5.5403 |
+| Median baseline | 5.5691 |
+| Route baseline | 5.5935 |
+
+The improvement over the capacity baseline is modest (approximately 0.86%). Planned capacity is an influential feature in the evaluation data, and local route-specific validation remains necessary.
+
+### CatBoost — Delay Prediction
+
+CatBoost uses gradient boosting, training trees sequentially to improve earlier predictions. Its support for categorical variables is useful for route, direction and stop identifiers. The final in-trip model uses 500 trees and includes previous-stop delay, scheduled timing, stop order and other journey features.
+
+| Held-out approach | MAE (minutes) |
+|---|---:|
+| In-trip CatBoost | 0.9131 |
+| Previous-stop baseline | 1.2961 |
+| Pre-trip CatBoost | 3.7326 |
+| Historical median | 4.0023 |
+| On-time baseline | 5.2778 |
+
+The in-trip model reduces MAE by approximately 29.5% relative to the previous-stop baseline. It was evaluated on a historical MBTA subset and requires previous-stop information; it is not a verified live ETA model for Egyptian university buses.
+
+### Final Model Evaluation
+
+| Metric | Random Forest (demand) | In-trip CatBoost (delay) |
+|---|---:|---:|
+| MAE | 3.42 passengers | 0.91 minutes |
+| RMSE | 4.25 passengers | 1.43 minutes |
+| R² | 0.6115 | 0.9281 |
+
+The models solve different regression tasks on different datasets, so their R² values are not a direct comparison of algorithm superiority. R² is not classification accuracy.
+
+### Bus Allocation Optimization
+
+The allocation algorithm enumerates feasible integer combinations of 24-seat and 55-seat buses, subject to available vehicle and driver constraints. It prioritizes reducing unmet demand, then unused seats, then the number of buses. Forecasts support planning, while operational recommendations use recorded requests and require staff approval before publication.
+
+The evaluation investigates resource trade-offs under simulated conditions. It does not establish fleet-wide optimality across simultaneous departures or measured real-world service improvements.
+
+### Training & Model Deployment
+
+```mermaid
+flowchart LR
+    A[Data preparation] --> B[Chronological splits]
+    B --> C[Baseline evaluation]
+    C --> D[Model training]
+    D --> E[Held-out evaluation]
+    E --> F[Model export]
+    F --> G[Browser inference]
+```
+
+The connected application uses JavaScript-compatible representations of the trained models for client-side inference. The Python models are trained beforehand; opening the website does not retrain them or require a running Python server. Database operations and operational allocation remain in the backend.
+
+### Training Notebook & Evaluation Graphs
+
+| Resource | Content |
+|---|---|
+| [UniRide Training Notebook](UniRide_Training_Public.ipynb) | Curated Jupyter notebook with preparation, model training, evaluation, optimization and selected outputs |
+| [ML Portfolio Archive](UniRide_ML_Portfolio.zip) | 44 graphs, evaluation metrics, dependencies, notebook and graph index |
+
+The portfolio includes demand and delay model comparisons, actual-versus-predicted plots, residual analysis, prediction intervals, CatBoost learning curves, feature importance and allocation trade-offs. Earlier exploratory experiments are grouped separately from final model results. The curated notebook retains recorded outputs and has not been rerun end-to-end after curation.
+
+> **Evaluation scope:** Demand results use simulated university transportation evaluation data; delay results use historical MBTA records with retrospective filtering. Shortage warning thresholds and real-world generalization require further validation. Predictions are advisory, not automatic dispatch decisions.
+
+---
+
+## Database & Backend Engineering
+
+UniRide includes PostgreSQL and Microsoft SQL Server implementations of its relational transportation database. The extended application uses PostgreSQL hosted on Supabase; SQL Server provides a separate native T-SQL implementation for database development and review.
+
+| Resource | Description |
+|---|---|
+| [PostgreSQL Package](UniRide_PostgreSQL.zip) | SQL schema, relational constraints, database routines and installation resources |
+| [Microsoft SQL Server Package](UniRide_SQL_Server-2.zip) | T-SQL schema, views, stored procedures and installation resources |
+| [Entity Relationship Diagram](UniRide_ERD.svg) | Visual representation of the relational design |
+
+The database packages contain a 55-table design, including users, organizations, roles, students, drivers, vehicles, routes, trips, reservations, additional-bus requests, notifications, operational records and prediction-related entities. The design uses primary and foreign keys, indexes, constraints, views, triggers and stored database routines to support data integrity and transportation workflows.
+
+### Backend Services
+
+Supabase Edge Functions provide API operations for account authentication, role-scoped access, seat reservations, cancellations, extra-bus requests, journey updates, notifications and administrative actions. Database-side checks prevent overbooking and support vehicle and driver availability validation.
+
+The connected version's database workflows and build were tested, but complete live browser integration and production security have not been independently verified. The database packages are reconstructed development implementations, not exact live Supabase backups; their installers have not been fully executed against both database engines in the available environment.
+
+Live backups, deployment secrets and privileged operational credentials are not intended for public distribution.
+
+---
+
 ## Technologies & Tools
 
 | Area | Tools & Technologies |
 |---|---|
 | Frontend Development | HTML5, CSS3, JavaScript |
-| Prototype Data Storage | Browser Local Storage |
+| Public Preview Storage | Browser Local Storage |
+| Connected Frontend Build | Vite |
+| Backend | Supabase Edge Functions, TypeScript, REST-style API |
+| Databases | PostgreSQL, Microsoft SQL Server |
+| Database Programming | SQL, PL/pgSQL, T-SQL |
+| Machine Learning | Python, Scikit-learn, CatBoost, Jupyter |
+| Model Deployment | JavaScript Client-Side Inference |
+| Optimization | Constrained Integer Optimization |
 | UI/UX Design | Figma |
 | System Modeling | UML, Visual Paradigm, Mermaid |
 | Database Design | ERD, Relational Data Modeling |
@@ -688,7 +833,7 @@ The following dashboards present the results of the simulated system evaluation.
 | Data Analysis | KPI Analysis, Before-and-After Simulation |
 | Project Management | Jira, Agile, Scrum |
 | Development Lifecycle | Agile / Incremental SDLC |
-| Version Control & Hosting | GitHub, GitHub Pages |
+| Version Control & Hosting | Git, GitHub, GitHub Pages; Cloudflare Pages-compatible connected build |
 | Documentation | Microsoft Word |
 | Presentation | Canva, Microsoft PowerPoint |
 
@@ -731,31 +876,30 @@ The presentation was developed collaboratively as part of the team's final acade
 
 ## Getting Started
 
-### Run Online
+### Interactive Preview
 
-Access the hosted prototype through GitHub Pages:
+[Launch UniRide](https://rana6146955-commits.github.io/UniRide-University-transportation-management-system/UniRide.html) to explore the standalone interface hosted on GitHub Pages.
 
-[Launch UniRide Website](https://rana6146955-commits.github.io/UniRide-University-transportation-management-system/UniRide.html)
-
-### Run Locally
-
-Clone the repository:
+### Run the Public Preview Locally
 
 ```bash
 git clone https://github.com/rana6146955-commits/UniRide-University-transportation-management-system.git
-```
-
-Navigate to the project folder:
-
-```bash
 cd UniRide-University-transportation-management-system
 ```
 
-Open `UniRide.html` in a modern web browser.
+Open `UniRide.html` in a modern browser. No installation is required for this standalone preview. It is separate from the Supabase-connected application.
 
-No additional installation is required for the standalone HTML prototype.
+### Explore the Machine Learning Work
 
-Use the demonstration account options available on the login page to explore the different role-based workspaces.
+Open [UniRide_Training_Public.ipynb](UniRide_Training_Public.ipynb) directly on GitHub, or download and extract [UniRide_ML_Portfolio.zip](UniRide_ML_Portfolio.zip). Install the dependencies listed in its `requirements.txt`, provide the evaluation workbook and follow the notebook's data acquisition instructions. The MBTA data download requires an internet connection.
+
+### Explore the Database Implementations
+
+Download the PostgreSQL or SQL Server package and follow its included setup instructions. Use a fresh development database, not an existing production system.
+
+### Connected Application
+
+The connected frontend, backend deployment configuration and operational database are maintained separately. Its static build uses `npm install` and `npm run build`, with `dist/` as the output directory for Cloudflare Pages. These commands apply to the separate connected source, not this standalone public repository.
 
 ---
 
@@ -763,98 +907,57 @@ Use the demonstration account options available on the login page to explore the
 
 ```text
 UniRide/
-│
 ├── README.md
 ├── UniRide.html
 ├── SDLC_Plan.md
-├── UniRide_ERD.svg
-├── UniRide_Diagrams.zip
+├── UniRide_Documentation.pdf
 ├── UniRide — Software Engineering Project.pptx
+├── UniRide_ERD.svg
+├── UniRide_PostgreSQL.zip
+├── UniRide_SQL_Server-2.zip
+├── UniRide_Training_Public.ipynb
+├── UniRide_ML_Portfolio.zip
 ├── UniRide_Scheduled_Bus_Evaluation_Enhanced.xlsx
-│
 ├── Dashboard1.jpeg
 ├── Dashboard2.jpeg
 ├── Dashboard3.jpeg
 ├── Dashboard4.jpeg
 ├── Dashboard5.jpeg
-│
 ├── diagrams/
-│   ├── Use_Case_Diagram.png
-│   ├── Context_Diagram.png
-│   ├── DFD_Level_0.png
-│   ├── ERD.png
-│   ├── Class_Diagram.png
-│   ├── System_Architecture.png
-│   ├── User_Flow.png
-│   │
-│   ├── Activity_Diagrams/
-│   │   ├── Student.png
-│   │   ├── Driver.png
-│   │   ├── Transportation_Staff.png
-│   │   └── Administrator.png
-│   │
-│   └── Sequence_Diagrams/
-│       └── 21 sequence diagram images
-│
 └── screenshots/
-    ├── Landing_Page.png
-    ├── Login_Page.png
-    ├── Student_Dashboard.png
-    ├── Driver_Dashboard.png
-    ├── Staff_Dashboard.png
-    ├── Admin_Dashboard.png
-    ├── Explore_Routes.png
-    ├── Route_Map.png
-    ├── Seat_Reservation.png
-    ├── Reservation_Confirmed.png
-    ├── Additional_Bus_Management.png
-    ├── Report_Incident.png
-    ├── Transportation_Reports.png
-    ├── Roles_and_Permissions.png
-    └── Arabic_Dashboard.png
 ```
 
 ---
 
 ## Implementation Status
 
-UniRide is currently an interactive front-end prototype demonstrating the main university transportation workflows using browser-local data.
+UniRide includes a public standalone preview and a separate extended full-stack academic implementation.
 
-### Current Prototype
+| Component | Status |
+|---|---|
+| Bilingual role-based interface | Available as a public standalone preview |
+| Requirements, UML, ERD and UI/UX design | Documented |
+| PostgreSQL and SQL Server database designs | Implementation packages available |
+| Supabase backend and authentication | Implemented in the separate connected version |
+| Booking and additional-bus workflows | Database-level tests performed |
+| Random Forest and CatBoost | Trained and evaluated; exported for client-side inference |
+| Bus allocation | Implemented and tested on generated cases |
+| Power BI dashboards | Evaluation dashboards available |
+| Connected application build | Build and model conversion tests performed |
+| Full live browser integration | Further verification required |
+| Real-world deployment and production assurance | Future work |
 
-- Role-based workspaces
-- Route and schedule browsing
-- Seat reservation and cancellation
-- Bus capacity visualization
-- Additional-bus request submission and withdrawal
-- Grouped student demand
-- Additional-bus approval and departure creation
-- Driver trip status updates
-- Notification and support interfaces
-- Arabic and English interfaces
-
-### Proposed Production System
-
-- Backend and relational database integration
-- Production-level authentication and authorization
-- Additional-bus rejection and postponement
-- Conflict-free bus and driver assignment
-- Physical bus dispatch coordination
-- Real-time GPS integration
-- Secure communication and centralized data storage
-- Automated notification delivery
-- Production security, performance, and reliability testing
-
-The current prototype is intended for academic demonstration and system validation rather than production transportation operations.
+The public GitHub Pages preview is not the live Supabase application. The project is intended for academic demonstration and evaluation, not production transportation operations.
 
 ---
 
 ## Future Enhancements
 
-- Backend development and relational database integration
+- Complete live browser integration and production security testing
 - Real-time GPS bus tracking
-- Machine learning-based delay prediction
-- Predictive transportation demand analysis
+- Local-data validation of demand and delay predictions
+- Improved shortage warning thresholds and fleet-wide optimization
+- Automated model monitoring and retraining
 - AI-based complaint classification
 - AI-powered virtual transportation assistant
 - QR-code boarding and attendance verification
@@ -867,7 +970,7 @@ The current prototype is intended for academic demonstration and system validati
 
 ## My Contribution
 
-My contribution focused on requirements engineering, project documentation, and the specification of transportation workflows.
+My contribution focused on requirements engineering, project documentation, and transportation workflow specification. My portfolio also documents the extended database, machine learning and analytics work presented in this repository.
 
 - Defined the project problem, scope, and objectives.
 - Contributed to the project abstract and introduction.
@@ -892,14 +995,14 @@ My contribution focused on requirements engineering, project documentation, and 
 | Academic Year | 2026/2027 |
 | Methodology | Agile / Incremental |
 | Project Type | Academic Team Project |
-| Application Type | Bilingual Role-Based Web Application |
+| Application Type | Bilingual Role-Based Web Application with ML and Analytics |
 | Evaluation | Simulated Before-and-After Analysis |
 
 ## Acknowledgments
 
 UniRide was developed as a collaborative academic team project at Damietta University.
 
-The project combines contributions in requirements engineering, system analysis, UML modeling, database design, UI/UX design, web prototyping, project management, documentation, and data analytics.
+The project combines contributions in requirements engineering, system analysis, UML modeling, database design, UI/UX design, web development, project management, documentation, data analytics, and machine learning.
 
 All team members contributed to the development and completion of the academic project according to their assigned responsibilities.
 
@@ -908,7 +1011,7 @@ All team members contributed to the development and completion of the academic p
 <p align="center">
   <b>UniRide</b><br>
   A smarter transport day for everyone.<br><br>
-  <a href="https://rana6146955-commits.github.io/UniRide-University-transportation-management-system/UniRide.html">Live Website</a> ·
+  <a href="https://rana6146955-commits.github.io/UniRide-University-transportation-management-system/UniRide.html">Interactive Preview</a> ·
   <a href="https://www.figma.com/design/WbcLfucE5s3bcnSBaRmDOa/UniRide-%E2%80%94-Complete-Linked-Prototype?node-id=0-1&t=WQWAVZb92vV5HH2u-1">Figma Prototype</a> ·
   <a href="SDLC_Plan.md">SDLC Plan</a> ·
   <a href="diagrams/">System Diagrams</a> ·
